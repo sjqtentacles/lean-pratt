@@ -1,0 +1,13 @@
+{"plugins": [],
+ "package": "lean-pratt",
+ "options": {},
+ "name": "TestMain",
+ "isModule": false,
+ "importArts":
+ {"Pratt.Spec":
+  ["/Users/asarkisyan/Documents/lean-pratt/.lake/build/lib/lean/Pratt/Spec.olean"],
+  "Pratt.Proofs":
+  ["/Users/asarkisyan/Documents/lean-pratt/.lake/build/lib/lean/Pratt/Proofs.olean"],
+  "Pratt.Defs":
+  ["/Users/asarkisyan/Documents/lean-pratt/.lake/build/lib/lean/Pratt/Defs.olean"]},
+ "dynlibs": []}

@@ -1,0 +1,9 @@
+{"plugins": [],
+ "package": "lean-pratt",
+ "options": {},
+ "name": "Pratt.Spec",
+ "isModule": false,
+ "importArts":
+ {"Pratt.Defs":
+  ["/Users/asarkisyan/Documents/lean-pratt/.lake/build/lib/lean/Pratt/Defs.olean"]},
+ "dynlibs": []}

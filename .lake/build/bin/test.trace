@@ -1,0 +1,23 @@
+{"synthetic": false,
+ "schemaVersion": "2025-09-10",
+ "outputs": "e0c3731288fef25d",
+ "log":
+ [{"message":
+   ".> MACOSX_DEPLOYMENT_TARGET=99.0 /Users/asarkisyan/.elan/toolchains/leanprover--lean4---v4.31.0/bin/clang -o /Users/asarkisyan/Documents/lean-pratt/.lake/build/bin/test @/Users/asarkisyan/Documents/lean-pratt/.lake/build/bin/test.rsp",
+   "level": "trace"}],
+ "inputs":
+ [["linkObjs",
+   [["/Users/asarkisyan/Documents/lean-pratt/.lake/build/ir/TestMain.c.o.export",
+     "9d2969ba9e70c08d"],
+    ["/Users/asarkisyan/Documents/lean-pratt/.lake/build/ir/Pratt/Defs.c.o.export",
+     "e7b2590b5a2b3bd9"],
+    ["/Users/asarkisyan/Documents/lean-pratt/.lake/build/ir/Pratt/Spec.c.o.export",
+     "83b72ac8d4897b7f"],
+    ["/Users/asarkisyan/Documents/lean-pratt/.lake/build/ir/Pratt/Proofs.c.o.export",
+     "eed50cacd7f9dc07"]]],
+  ["linkLibs", "00000000000006bb"],
+  ["Lean 4.31.0, commit 68218e876d2a38b1985b8590fff244a83c321783",
+   "fc45ac412f28501c"],
+  ["traceArgs: #[]", "00000000000006bb"],
+  ["arm64-apple-darwin24.6.0", "77c16133d139df5a"]],
+ "depHash": "d734ac6994767b46"}

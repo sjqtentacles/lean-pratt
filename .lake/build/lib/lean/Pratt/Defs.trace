@@ -1,0 +1,32 @@
+{"synthetic": false,
+ "schemaVersion": "2025-09-10",
+ "outputs":
+ {"o": ["7b44e603e28e2394.olean"],
+  "m": false,
+  "i": "ba25aca2daafceaa.ilean",
+  "c": "6f35f23e20909a49.c"},
+ "log":
+ [{"message":
+   ".> LEAN_PATH=/Users/asarkisyan/Documents/lean-pratt/.lake/build/lib/lean /Users/asarkisyan/.elan/toolchains/leanprover--lean4---v4.31.0/bin/lean /Users/asarkisyan/Documents/lean-pratt/Pratt/Defs.lean -o /Users/asarkisyan/Documents/lean-pratt/.lake/build/lib/lean/Pratt/Defs.olean -i /Users/asarkisyan/Documents/lean-pratt/.lake/build/lib/lean/Pratt/Defs.ilean -c /Users/asarkisyan/Documents/lean-pratt/.lake/build/ir/Pratt/Defs.c --setup /Users/asarkisyan/Documents/lean-pratt/.lake/build/ir/Pratt/Defs.setup.json --json",
+   "level": "trace"}],
+ "inputs":
+ [["Pratt.Defs:deps",
+   [["deps",
+     [["«lean-pratt»/Pratt:extraDep",
+       [["@«lean-pratt»:extraDep", "00000000000006bb"]]],
+      ["imports", "00000000000006bb"]]],
+    ["libs",
+     [["import dynlibs", "00000000000006bb"],
+      ["package external libraries", "00000000000006bb"],
+      ["module dynlibs", "00000000000006bb"],
+      ["module plugins", "00000000000006bb"]]]]],
+  ["Lean 4.31.0, commit 68218e876d2a38b1985b8590fff244a83c321783",
+   "fc45ac412f28501c"],
+  ["/Users/asarkisyan/Documents/lean-pratt/Pratt/Defs.lean",
+   "32d5b61f4f813ae2"],
+  ["options", "00000000000006bb"],
+  ["isModule: false", "feefd2a0d3a1847e"],
+  ["Module.name: Pratt.Defs", "258b28d77005510a"],
+  ["Package.id?: (some lean-pratt)", "1ea98a5db00aa89e"],
+  ["Module.leanArgs: #[]", "00000000000006bb"]],
+ "depHash": "1f84a3bd1d06985f"}
